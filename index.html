@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wanderlust Travel Blog</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <!-- Header / Navbar -->
+  <header class="bg-transparent absolute w-full top-0 left-0 z-50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between p-6">
+      <!-- Logo -->
+      <div class="flex items-center gap-2">
+        <span class="text-white font-bold text-xl">WANDERLUST</span>
+      </div>
+      <!-- Nav Links -->
+      <nav class="hidden md:flex items-center gap-6 text-white font-medium">
+        <a href="#" class="hover:underline">AFRICA</a>
+        <a href="#" class="hover:underline">ASIA</a>
+        <div class="relative group">
+          <a href="#" class="hover:underline flex items-center gap-1">AMERICAS</a>
+          <!-- Dropdown -->
+          <div class="absolute hidden group-hover:block bg-white text-black mt-2 py-2 rounded shadow-lg">
+            <a href="#" class="block px-4 py-2 hover:bg-gray-100">North America</a>
+            <a href="#" class="block px-4 py-2 hover:bg-gray-100">South America</a>
+          </div>
+        </div>
+        <a href="#" class="hover:underline">EUROPE</a>
+        <a href="#" class="hover:underline">ABOUT US</a>
+        <a href="#" class="hover:underline">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative h-screen bg-cover bg-center" style="background-image: url('pexels-pixabay-459225.jpg');">
+    <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-center px-4">
+      <h1 class="text-white text-4xl md:text-6xl font-serif font-bold mb-4">Wanderlust Travel Blog</h1>
+      <p class="text-white text-lg md:text-2xl mb-6">Better to see something once than hear about it a thousand times!</p>
+      <div class="flex gap-4">
+        <button class="bg-white text-black px-6 py-2 font-medium hover:bg-gray-200 transition">EXPLORE</button>
+        <button class="border border-white text-white px-6 py-2 font-medium hover:bg-white hover:text-black transition">JOURNIES</button>
+      </div>
+    </div>
+  </section>
+
+
+  
+<!-- Intro Section -->
+<section class="container mx-auto px-4 -mt-20 relative z-10">
+    <div class="bg-white shadow-lg rounded-lg p-6 md:p-12 text-center">
+        <h2 class="text-xl md:text-2xl font-semibold mb-4">We travel the world, and tell you how it looks!</h2>
+        <p class="text-gray-600 text-sm md:text-base">Proin gravida nibh vel velit auctor aliquet. Aenean sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh id elit. Duis sed odio sit amet nibh vulputate cursus a sit amet mauris. Morbi accumsan ipsum velit. Nam nec tellus a odio tincidunt auctor a ornare odio.</p>
+    </div>
+</section>
+
+<!-- Blog Posts -->
+<section class="container mx-auto px-4 py-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+    <!-- Posts Column -->
+    <div class="md:col-span-2 flex flex-col gap-8">
+        <!-- Post 1 -->
+        <div class="bg-white shadow rounded-lg overflow-hidden">
+            <img src="lake-mountains.jpg" alt="African Wildlife" class="w-full">
+            <div class="p-6">
+                <div class="text-gray-400 text-sm mb-2">Jan 9, 2026</div>
+                <h3 class="text-xl font-semibold mb-2">African Wildlife</h3>
+                <p class="text-gray-600 text-sm mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+                <a href="#" class="text-blue-600 text-sm font-semibold">Read More →</a>
+            </div>
+        </div>
+
+        <!-- Post 2 Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white shadow rounded-lg overflow-hidden">
+                <img src="beautiful-scenery-dry-tree-green-mountain-covered-with-fog.jpg" alt="Great Pyramids" class="w-full">
+                <div class="p-4">
+                    <div class="text-gray-400 text-sm mb-1">Jan 8, 2026</div>
+                    <h3 class="text-lg font-semibold mb-1">Great Pyramids of Giza</h3>
+                    <p class="text-gray-600 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <a href="#" class="text-blue-600 text-sm font-semibold">Read More →</a>
+                </div>
+            </div>
+            <div class="bg-white shadow rounded-lg overflow-hidden">
+                <img src="group-elephants-big-green-tree-wilderness.jpg" alt="Desert Safari" class="w-full">
+                <div class="p-4">
+                    <div class="text-gray-400 text-sm mb-1">Nov 2, 2026</div>
+                    <h3 class="text-lg font-semibold mb-1">Desert Safari in UAE</h3>
+                    <p class="text-gray-600 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <a href="#" class="text-blue-600 text-sm font-semibold">Read More →</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Post 3 Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white shadow rounded-lg overflow-hidden">
+                <img src="closeup-shot-beautiful-butterfly-with-interesting-textures-orange-petaled-flower.jpg" alt="Mountains" class="w-full">
+                <div class="p-4">
+                    <div class="text-gray-400 text-sm mb-1">Oct 17, 2027</div>
+                    <h3 class="text-lg font-semibold mb-1">A day on the mountains</h3>
+                    <p class="text-gray-600 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <a href="#" class="text-blue-600 text-sm font-semibold">Read More →</a>
+                </div>
+            </div>
+            <div class="bg-white shadow rounded-lg overflow-hidden">
+                <img src="enchanted-forest-fantasy-background.jpg" alt="Christ The Savior" class="w-full">
+                <div class="p-4">
+                    <div class="text-gray-400 text-sm mb-1">Oct 10, 2027</div>
+                    <h3 class="text-lg font-semibold mb-1">Christ The Savior – Rio de Janeiro</h3>
+                    <p class="text-gray-600 text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <a href="#" class="text-blue-600 text-sm font-semibold">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="flex flex-col gap-8">
+        <div class="bg-white p-4 shadow rounded-lg">
+            <input type="text" placeholder="Search..." class="w-full px-3 py-2 border border-gray-300 rounded">
+        </div>
+        <div class="bg-white p-4 shadow rounded-lg">
+            <h3 class="font-semibold mb-2">Recent Posts</h3>
+            <ul class="text-gray-600 text-sm space-y-1">
+                <li>African Wildlife</li>
+                <li>Great Pyramids of Giza</li>
+                <li>Desert Safari in UAE</li>
+                <li>A day on the mountains</li>
+                <li>Christ The Savior – Rio de Janeiro</li>
+            </ul>
+        </div>
+        <div class="bg-white p-4 shadow rounded-lg">
+            <h3 class="font-semibold mb-2">Categories</h3>
+            <ul class="text-gray-600 text-sm space-y-1">
+                <li>Africa (3)</li>
+                <li>Asia (5)</li>
+                <li>Europe (5)</li>
+                <li>North America (2)</li>
+                <li>South America (2)</li>
+            </ul>
+        </div>
+        <div class="bg-white p-4 shadow rounded-lg">
+            <h3 class="font-semibold mb-2">Archives</h3>
+            <ul class="text-gray-600 text-sm space-y-1">
+                <li>January 2018</li>
+                <li>November 2017</li>
+                <li>October 2017</li>
+                <li>August 2017</li>
+            </ul>
+        </div>
+    </aside>
+</section>
+
+<!-- Footer -->
+<footer class="bg-black text-gray-300 py-16 mt-16">
+    <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+            <div class="text-white text-2xl font-bold flex items-center gap-2 mb-4"><i class="fa-solid fa-mountain-sun"></i> Wanderlust</div>
+            <p class="text-gray-400 text-sm">Nullam ac urna eu felis dapibus condimentum sit amet a augue. Sed non neque elit.</p>
+        </div>
+        <div>
+            <h3 class="font-semibold text-white mb-4">Categories</h3>
+            <ul class="space-y-1 text-gray-400 text-sm">
+                <li>Africa (3)</li>
+                <li>Asia (5)</li>
+                <li>Europe (5)</li>
+                <li>North America (2)</li>
+                <li>South America (2)</li>
+            </ul>
+        </div>
+        <div>
+            <h3 class="font-semibold text-white mb-4">Recent Posts</h3>
+            <ul class="space-y-1 text-gray-400 text-sm">
+                <li>African Wildlife</li>
+                <li>Great Pyramids of Giza</li>
+                <li>Desert Safari in UAE</li>
+                <li>A day on the mountains</li>
+                <li>Christ The Savior – Rio de Janeiro</li>
+            </ul>
+        </div>
+        <div>
+            <h3 class="font-semibold text-white mb-4">Gallery</h3>
+            <div class="grid grid-cols-3 gap-2">
+                <img src="beautiful-scenery-dry-tree-green-mountain-covered-with-fog.jpg" alt="">
+                <img src="closeup-shot-beautiful-butterfly-with-interesting-textures-orange-petaled-flower.jpg" alt="">
+                <img src="enchanted-forest-fantasy-background.jpg" alt="">
+                <img src="group-elephants-big-green-tree-wilderness.jpg" alt="">
+                <img src="lake-mountains.jpg" alt="">
+                <img src="pexels-pixabay-459225.jpg" alt="">
+            </div>
+        </div>
+    </div>
+    <div class="text-gray-500 text-sm text-center mt-8">
+        Copyright © 2026 Wanderlust Travel Diary
+    </div>
+</footer>
+
+</body>
+</html>
